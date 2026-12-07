@@ -38,7 +38,7 @@ oauthlib==4.0.1
     #   social-auth-core
 packaging==26.3
     # via django-globus-portal-framework
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via
     #   python-jose
     #   rsa
