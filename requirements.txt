@@ -4,7 +4,7 @@ asgiref==3.12.1
     # via
     #   django
     #   social-auth-app-django
-certifi==2026.7.22
+certifi==2026.10.18
     # via requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
