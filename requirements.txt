@@ -32,7 +32,7 @@ globus-sdk==3.65.0
     # via django-globus-portal-framework
 idna==3.19
     # via requests
-oauthlib==3.3.1
+oauthlib==4.0.1
     # via
     #   requests-oauthlib
     #   social-auth-core
