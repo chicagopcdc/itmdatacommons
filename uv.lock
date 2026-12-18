@@ -284,7 +284,7 @@ wheels = [
 [[package]]
 name = "django-globus-portal-framework"
 version = "0.4.15"
-source = { git = "https://github.com/chicagopcdc/django-globus-portal-framework.git?rev=192c872c3e0912147a0d46086b9f9d86e70a59c6#192c872c3e0912147a0d46086b9f9d86e70a59c6" }
+source = { git = "https://github.com/chicagopcdc/django-globus-portal-framework.git?rev=e41b085a0f67cc319ba067b1328ff9c44eac4c8a#e41b085a0f67cc319ba067b1328ff9c44eac4c8a" }
 dependencies = [
     { name = "django" },
     { name = "globus-sdk" },
@@ -328,7 +328,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "django-globus-portal-framework", git = "https://github.com/chicagopcdc/django-globus-portal-framework.git?rev=192c872c3e0912147a0d46086b9f9d86e70a59c6" }]
+requires-dist = [{ name = "django-globus-portal-framework", git = "https://github.com/chicagopcdc/django-globus-portal-framework.git?rev=e41b085a0f67cc319ba067b1328ff9c44eac4c8a" }]
 
 [[package]]
 name = "oauthlib"

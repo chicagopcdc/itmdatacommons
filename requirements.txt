@@ -23,7 +23,7 @@ django==6.1.4
     # via
     #   django-globus-portal-framework
     #   social-auth-app-django
-django-globus-portal-framework @ git+https://github.com/chicagopcdc/django-globus-portal-framework.git@192c872c3e0912147a0d46086b9f9d86e70a59c6
+django-globus-portal-framework @ git+https://github.com/chicagopcdc/django-globus-portal-framework.git@e41b085a0f67cc319ba067b1328ff9c44eac4c8a
     # via itmdatacommons
 globus-sdk==3.65.0
     # via django-globus-portal-framework
