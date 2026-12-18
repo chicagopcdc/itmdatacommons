@@ -7,3 +7,6 @@ requires-python = ">=3.13"
 dependencies = [
     "django-globus-portal-framework>=0.4.15",
 ]
+
+[tool.uv.sources]
+django-globus-portal-framework = { git = "https://github.com/chicagopcdc/django-globus-portal-framework.git", rev = "e41b085a0f67cc319ba067b1328ff9c44eac4c8a" }

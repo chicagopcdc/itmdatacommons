@@ -1,0 +1,23 @@
+{% extends "globus-portal-framework/v2/base.html" %}
+{% load is_active index_template is_active %}
+{% load static %}
+{% block breadcrumb_items %}
+{% endblock %}
+{% block title %}Log in{% endblock %}
+
+{% block body %}
+<div class="container">
+  <div class="mt-4">
+    <div class="card mx-auto" style="max-width: 32rem;">
+      <div class="card-header">Log in</div>
+      <div class="card-body">
+        <form method="post" action="{% url 'social:begin' 'globus' %}">
+          {% csrf_token %}
+          <input type="hidden" name="next" value="{{ next }}">
+          <button type="submit" class="btn btn-primary">Log in with Globus</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
